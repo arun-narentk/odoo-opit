@@ -8,5 +8,5 @@ For Odoo 20.0. Offline: reads files, connects to nothing.
 - `opit plan`: notes on a saved PostgreSQL JSON plan, with buffers, and a comparison of two plans.
 - A plan can be shown under a finding, or added to a before and after comparison.
 
-Not for production diagnosis. Tried only by its author, on controlled cases and two addons.
+Not for production diagnosis. Measured by its author on controlled cases and two addons. One other developer tried it and was happy; no detailed feedback was recorded.
 See [evidence](evidence/) for what was measured and what was not.

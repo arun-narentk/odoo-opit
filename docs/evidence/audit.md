@@ -32,11 +32,12 @@ passed and 3 were skipped (they need local profiler samples).
 
 ## Not done
 CI passed on GitHub (Linux, Python 3.12) on 27-Dec-2026. Not tested
-on Windows, on other Python versions, by another developer, or on a large real application.
+on Windows, on other Python versions, or on a large real application. One other developer tried it
+and was happy (reported by the author on 27-Dec-2026; no filled feedback form).
 
 ## Release view
 | Use | Ready? |
 |---|---|
 | Your own development | yes, check findings by hand |
-| Public experimental release | not yet: review the planning notes in `docs/`, get another developer to try it |
+| Public experimental release | done on 27-Dec-2026, tag `v0.0.1` |
 | Production diagnosis | no |
